@@ -5,8 +5,8 @@ This is a 3D Engine developed during the 3DEngines subject.
 ## Team
 
 ## Subsystems
-Engine Structure, 
-Mesh Binary Format,
+· Engine Structure
+· Mesh Binary Format
  GameObject Hierarchy & Inspector,
  Importer, 
 Components Transform,
