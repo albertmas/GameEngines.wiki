@@ -3,6 +3,7 @@ Welcome to the IrrealEngine wiki!
 This is a 3D Engine developed during the 3DEngines subject. 
 
 ## Team
+Albert Mas & Guillem Arman
 
 ## Subsystems
 - Engine Structure
@@ -23,6 +24,7 @@ Wwise Implementation:
 ## Video
 
 ## Links
+[Irreal Engine](https://github.com/albertmas/GameEngines) is a 3D game engine created by [Albert Mas](https://github.com/albertmas/) and [Guillem Arman](https://github.com/GuillemArman) for the Game Engines university subject at [UPC-CITM](https://www.citm.upc.edu/).
 
 ## Libraries
 - [DeviceId](https://github.com/MatthewKing/DeviceId) Version Deceber 2015:
