@@ -8,7 +8,7 @@ This is a 3D Engine developed during the 3DEngines subject.
 - Engine Structure
 - Mesh Binary Format
 - GameObject Hierarchy & Inspector
-- Importer,
+- Importer
 - Components Transform
 - Mesh and Texture;
 - Serialization
