@@ -5,6 +5,17 @@ This is a 3D Engine developed during the 3DEngines subject.
 ## Team
 
 ## Subsystems
+Engine Structure, 
+Mesh Binary Format,
+ GameObject Hierarchy & Inspector,
+ Importer, 
+Components Transform,
+ Mesh and Texture; 
+Serialization,
+ In-Game Assets Folder
+Component Camera,
+ Quadtree,
+ Mouse Picking
 
 ## 3rd Assignment
 Wwise Implementation:
